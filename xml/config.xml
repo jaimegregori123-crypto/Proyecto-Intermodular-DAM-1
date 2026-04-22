@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gym_config>
+    <centro>
+        <nombre>Titan Tracker Gym</nombre>
+        <ubicacion>Valencia, España</ubicacion>
+        <logo>assets/logo.png</logo>
+    </centro>
+    
+    <gamificacion>
+        <puntos_por_pr>100</puntos_por_pr>
+        <puntos_por_biometria>50</puntos_por_biometria>
+        <nivel_maximo>99</nivel_maximo>
+    </gamificacion>
+</gym_config>
